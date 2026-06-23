@@ -1,0 +1,17 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.txt
+recursive-include bot_marketing_notification *.css
+recursive-include bot_marketing_notification *.csv
+recursive-include bot_marketing_notification *.html
+recursive-include bot_marketing_notification *.ico
+recursive-include bot_marketing_notification *.js
+recursive-include bot_marketing_notification *.json
+recursive-include bot_marketing_notification *.md
+recursive-include bot_marketing_notification *.png
+recursive-include bot_marketing_notification *.py
+recursive-include bot_marketing_notification *.svg
+recursive-include bot_marketing_notification *.txt
+recursive-exclude bot_marketing_notification *.pyc
